@@ -179,3 +179,32 @@ FROM orders;
 
 SELECT *
 FROM order_items;
+
+
+
+UPDATE products
+SET stock = 0
+WHERE product_id = 2;
+
+SELECT *
+FROM products;
+
+
+
+-- chạy lại đặt hàng
+
+CALL create_order(
+        'Nguyen Van A'
+     );
+
+
+SELECT *
+FROM products;
+
+
+SELECT *
+FROM orders;
+
+
+SELECT *
+FROM order_items;
